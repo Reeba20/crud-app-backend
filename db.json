@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "name",
+      "category": "category",
+      "price": 123,
+      "stock": 123
+    },
+    {
+      "id": "2",
+      "name": "book",
+      "category": "books",
+      "price": "400",
+      "stock": "4"
+    },
+    {
+      "id": "3",
+      "name": "harry potter",
+      "category": "books",
+      "price": "123",
+      "stock": "4"
+    },
+    {
+      "id": "4",
+      "name": "shirt",
+      "category": "Clothes",
+      "price": "500",
+      "stock": "7"
+    },
+    {
+      "id": "5",
+      "name": "shoes",
+      "category": "footwear",
+      "price": "700",
+      "stock": "0"
+    },
+    {
+      "id": "59b1",
+      "name": "",
+      "category": "",
+      "price": "",
+      "stock": ""
+    }
+  ]
+}
